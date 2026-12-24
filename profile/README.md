@@ -2,7 +2,7 @@
 
 <br>
 
-### Small apps, made with care.
+### Small apps I wanted to use myself.
 
 <br>
 
