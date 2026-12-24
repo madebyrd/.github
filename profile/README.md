@@ -10,8 +10,10 @@
 
 **[Parchlet](https://parchlet.com)**
 
-Beautiful pages for the docs your agents write.<br>
-A native Mac reader that typesets Markdown like a book.
+Beautiful to read. Easy to review.
+
+A native Markdown reader for Mac. See what changed since your last read<br>
+and send feedback straight to Claude Code or Codex.
 
 [Website](https://parchlet.com) · [Report a problem or idea](https://github.com/madebyrd/parchlet-feedback/issues)
 
